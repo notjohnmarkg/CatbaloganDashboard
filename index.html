@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catbalogan City Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+    <header>
+        <h1>🏛️ Catbalogan City Governance Dashboard</h1>
+        <p>Transparent Governance & Citizen Engagement</p>
+    </header>
+
+    <main class="dashboard">
+        <div class="card">
+            <h2><i class="fas fa-bullhorn"></i> Announcements</h2>
+            <button id="viewAnnouncements">View Announcements</button>
+        </div>
+        <div class="card">
+            <h2><i class="fas fa-comment-dots"></i> Submit Feedback</h2>
+            <button id="submitFeedback">Submit Feedback</button>
+        </div>
+        <div class="card">
+            <h2><i class="fas fa-chart-bar"></i> City Stats</h2>
+            <button id="viewStats">View Stats</button>
+        </div>
+        <div class="card">
+            <h2><i class="fas fa-envelope"></i> Contact Officials</h2>
+            <button id="contactOfficials">Contact</button>
+        </div>
+    </main>
+
+    <div id="output" class="output"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
